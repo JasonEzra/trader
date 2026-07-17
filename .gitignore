@@ -1,0 +1,11 @@
+# Credentials & local config - never commit these
+mt5_config.json
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+*.egg-info/
+
+# Misc
+.DS_Store
